@@ -1,0 +1,141 @@
+<!DOCTYPE HTML>
+<!--
+	Veritas Search is an SEO, Website designer and Mobile App Design Agency Located in Botswana, Africa. 
+	With Over 7 years experience in the design and optimisation space
+-->
+<html>
+	<head>
+		<title>About Veritas Search</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+	</head>
+	<body class="is-preload">
+		<div id="page-wrapper">
+
+			<!-- Header -->
+				<header id="header">
+					<h1><a href="index.html">Veritas</a> Search</h1>
+					<nav id="nav">
+						<ul>
+							<li><a href="index.html">Home</a></li>
+							<li><a href="about.html">About Us</a></li>
+							<li><a href="contact.html">Contact</a></li>
+							<li><a href="services.html">Services</a></li>
+							<li><a href="portfolio.html">Portfolio</a></li>
+							<li><a href="faq.html">FAQ</a></li>
+									
+							<li><a href="contact.html" class="button">Get A Quote</a></li>
+						</ul>
+					</nav>
+				</header>
+
+			<!-- Main -->
+				<section id="main" class="container">
+					<header>
+						<h2>About Us</h2>
+						<p>We are a full-service digital agency specilizing in data-driven SEO, high-converting websites, and innovative mobile apps that help businesses scale.</p>
+					</header>
+					<div class="box">
+						<span class="image featured"><img src="images/pic01.jpg" alt="" /></span>
+						<h3>WHY WE BUILT THIS AGENCY</h3>
+						<p>Veritas Search started with a simple observation: too many businesses have beautiful websites that no one can find, and powerful apps that don't meet users needs. We believed development and marketing shouldn't exist in silos. Our mission is to bridge that gap. We build digital 
+						products that are not only technically impressive but are also strategically designed to be found, 
+						loved, and used by people. </p>
+						<div class="row">
+						<br>
+							<div class="row-6 row-12-mobilep">
+								<h3>WHAT WE DO</h3>
+								<p>Technical SEO Audits & Strategy. <br>
+								We go beyond keywords to fix the technical foundation of your site, 
+								ensuring search engines can crawl, index and rank your content effectively.</p>
+								<br>
+								<p> High performance Web Development <br>
+								From blazing-fast WordPress sites to complex custom web applications, we build for speed, security, 
+								and an exceptional user interface.</p>
+								<br>
+								<p>Native Mobile App Development <br>
+								We create inituitive and scalable iOS and Android apps that solve real 
+								problems for your users and drive engagement for your business.</p>
+							</div>
+							<br>
+							<div class="row-6 row-12-mobilep">
+							<br>
+								<h3>HOW WE DO EVERYTHING "OUR PROCESS"</h3>
+								<div class="row gtr-50 gtr-uniform">
+											
+											<div class="col-4"><span class="image fit"><img src="images/pic04.jpg" alt="" /></span></div>
+											<div class="col-4"><span class="image fit"><img src="images/pic04.jpg" alt="" /></span></div>
+											<div class="col-4"><span class="image fit"><img src="images/pic04.jpg" alt="" /></span></div>
+										</div>
+							</div>
+							<div class="row-6 row-12-mobilep">
+							<br>
+								<h3>MEET THE TEAM</h3>
+								<div class="row gtr-50 gtr-uniform">
+											
+											<div class="col-4"><span class="image fit"><img src="images/pic04.jpg" alt="" /></span></div>
+											<div class="col-4"><span class="image fit"><img src="images/pic04.jpg" alt="" /></span></div>
+											<div class="col-4"><span class="image fit"><img src="images/pic04.jpg" alt="" /></span></div>
+										</div>
+							</div>
+							<div class="row-6 row-12-mobilep">
+								<div class="box alt">
+								<br>
+								<h3>TRUSTED BY</h3>
+										<div class="row gtr-50 gtr-uniform">
+											
+											<div class="col-4"><span class="image fit"><img src="images/pic04.jpg" alt="" /></span></div>
+											<div class="col-4"><span class="image fit"><img src="images/pic04.jpg" alt="" /></span></div>
+											<div class="col-4"><span class="image fit"><img src="images/pic04.jpg" alt="" /></span></div>
+										</div>
+									</div>
+							</div>
+							<div class="row-6 row-12-mobilep">
+								<h3>HAVE AN IDEA WE CAN HELP WITH?</h3>
+								<p>1. Discover & Strategize <br>
+								We dive deep into your business goals, audience, and competitors to build a winning strategy.</p>
+								<br>
+								<p>2. Create & Develop <br>
+								Our team of experts designs and develops your solution with agile methodology, keeping you in the loop every step of the way.</p>
+								<br>
+								<p>3. Launch & Optimize <br>
+								We don't just deploy and disapper. We monitor perfomace, run tests, and continuously optimize for maximum results.</p>
+							</div>
+						</div>
+					</div>
+				</section>
+
+			<!-- Footer -->
+				<footer id="footer">
+				
+				<h4><b>Email:</b> Veritassearch8@gmail.com</h4>
+						<h4><b>Phone:</b> +267 75 239 109</h4>
+						<h4><b>Location:</b> Plot 3611 Masetlheng, Tlokweng, Botswana</h4>
+						<br>
+					<!--<ul class="icons">
+						<li><a href="#" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
+						<li><a href="#" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
+						<li><a href="#" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
+						<li><a href="#" class="icon brands fa-github"><span class="label">Github</span></a></li>
+						<li><a href="#" class="icon brands fa-dribbble"><span class="label">Dribbble</span></a></li>
+						<li><a href="#" class="icon brands fa-google-plus"><span class="label">Google+</span></a></li>
+					</ul>-->
+					<ul class="copyright">
+						<li>&copy;All rights reserved.</li><li>Design: <a href="#">Veritas Search</a></li>
+					</ul>
+				</footer>
+
+		</div>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/jquery.dropotron.min.js"></script>
+			<script src="assets/js/jquery.scrollex.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+
+	</body>
+</html>

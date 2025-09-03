@@ -1,0 +1,126 @@
+<!DOCTYPE HTML>
+<!--
+	Veritas Search is an SEO, Website designer and Mobile App Design Agency Located in Botswana, Africa. 
+	With Over 7 years experience in the design and optimisation space
+-->
+<html>
+	<head>
+		<title>Services offered by Veritas Search</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+	</head>
+	<body class="is-preload">
+		<div id="page-wrapper">
+
+			<!-- Header -->
+				<header id="header">
+					<h1><a href="index.html">Veritas</a> Search</h1>
+					<nav id="nav">
+						<ul>
+							<li><a href="index.html">Home</a></li>
+							<li><a href="about.html">About Us</a></li>
+							<li><a href="contact.html">Contact</a></li>
+							<li><a href="services.html">Services</a></li>
+							<li><a href="portfolio.html">Portfolio</a></li>
+							<li><a href="faq.html">FAQ</a></li>
+									
+							<li><a href="contact.html" class="button">Get A Quote</a></li>
+						</ul>
+					</nav>
+				</header>
+
+			<!-- Main -->
+				<section id="main" class="container">
+					<header>
+						<h2>Services</h2>
+						<p>We offer the best services when it comes to digital service provision</p>
+					</header>
+					<div class="box alt">
+										<div class="row gtr-50 gtr-uniform">
+											
+											<div class="col-4"><span class="image fit"><img src="images/pic04.jpg" alt="" /></span>
+											<p><b>Website Design & Management</b></p>
+											<br>
+											<p>We design stunning, high-converting websites and handle all the maintenance, so you can
+											focus on running your business. We create  unique, strategic designs that reflect your brand
+											 and captivate your audience. Every element is placed with a purpose - to guide visitors, build
+											  trust, and drive them to take action (call, buy, sign up)</p>
+											  <br>
+											  <p>Your website will look flawless and function perfectly on every device: desktop, tablet
+											   and smartphone. Built with search engines in mind from day one, helping you rank higher and get
+											    found by more customers. We build your site on a user-friendly platform and show you how to make
+											     simple updates yourself.</p>
+											     <br>
+											     <p>We run regular malware scans and implement firewalls to protect your site and your customers' data from threats.
+											      Sleep soundly knowing your website is backed up daily or weekly. If anything goes wrong, we restore it instantly.
+											       We handle all technical updates to keep your site running fast, secure, and compatible with modern browsers.
+											       </p>
+											       <br>
+											       <p>We monitor and optimize your site's speed because a slow website costs you visitors and sales.
+											        We get alerted instantly if your site goes down, and we work to get it back online fast, minimizing
+											         downtime. Need to change text, add a new photo, or publish a blog post? We can handle those for you.</p></div>
+											     
+											<div class="col-4"><span class="image fit"><img src="images/pic04.jpg" alt="" /></span>
+											<p><b>Mobile App Design & Management</b></p>
+											<br>
+											<p>We design, develop, and manage intuitive mobile apps that engage your audience and grow your business.
+											 We start by defining your app's goals, target audience, and core features to ensure we build an app that delivers
+											  real value. We mapout every user journey to create an intuitive, logical flow that feels natural and
+											   eliminates friction.</p>
+											   <br>
+											   <p>We craft beautiful, on-brand visual designs with stunning graphics, icons, and animations that users
+											    will love to interact with. Before we write a single line of code, we create a clickable prototype
+											     to validate the experience and gather feedback. We build high-performance apps that work seamlessly on
+											      both iOS (Apple App Store) and Android (Google Play Store) from a single codebase, saving you
+											       time and money.</p>
+											       <br>
+											       <p>For apps requiring maximum performance, we offer dedicated native development for iOS (Swift)
+											        and Android (Kotlin). We build the robust server infrastructure, databases, and APIs your
+											         app needs to function, and intergrate with your existing tools (e.g., payment gateways, CRM).
+											          </p>
+											          <br>
+											          <p>We manage the cloud servers that power your app, ensuring they are secure scalable, and always
+											           available. We continuously monitor your app's speed, stability, and resource usage to catch and fix issues
+											            before they affect users. We release regular updates to fix any bugs and ensure your app
+											             remains compatible with the latest OS versions and devices. We partner with you to plan
+											              and develop new features, turning your app into a growing, evolving product.</p></div>
+											<div class="col-4"><span class="image fit"><img src="images/pic04.jpg" alt="" /></span>
+											<p><b>Search Engine Optimization</b></p></div>
+											
+										</div>
+									</div>
+				</section>
+
+			<!-- Footer -->
+				<footer id="footer">
+				<h4><b>Email:</b> Veritassearch8@gmail.com</h4>
+						<h4><b>Phone:</b> +267 75 239 109</h4>
+						<h4><b>Location:</b> Plot 3611 Masetlheng, Tlokweng, Botswana</h4>
+						<br>
+				<!--	<ul class="icons">
+						<li><a href="#" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
+						<li><a href="#" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
+						<li><a href="#" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
+						<li><a href="#" class="icon brands fa-github"><span class="label">Github</span></a></li>
+						<li><a href="#" class="icon brands fa-dribbble"><span class="label">Dribbble</span></a></li>
+						<li><a href="#" class="icon brands fa-google-plus"><span class="label">Google+</span></a></li>
+					</ul>-->
+					<ul class="copyright">
+						<li>&copy; All rights reserved.</li><li>Design: <a href="#">Veritas Search</a></li>
+					</ul>
+				</footer>
+
+		</div>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/jquery.dropotron.min.js"></script>
+			<script src="assets/js/jquery.scrollex.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+
+	</body>
+</html>

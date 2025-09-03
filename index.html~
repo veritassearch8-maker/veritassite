@@ -1,0 +1,180 @@
+<!DOCTYPE HTML>
+<!--
+	Veritas Search is an SEO, Website designer and Mobile App Design Agency Located in Botswana, Africa. 
+	With Over 7 years experience in the design and optimisation space
+-->
+<html>
+	<head>
+		<title>Veritas Search</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+	</head>
+	<body class="landing is-preload">
+		<div id="page-wrapper">
+
+			<!-- Header -->
+				<header id="header" class="alt">
+					<h1><a href="index.html">Veritas</a> Search</h1>
+					<nav id="nav">
+						<ul>
+							<li><a href="index.html">Home</a></li>
+							<li><a href="about.html">About Us</a></li>
+							<li><a href="contact.html">Contact</a></li>
+							<li><a href="services.html">Services</a></li>
+							<li><a href="portfolio.html">Portfolio</a></li>
+							<li><a href="faq.html">FAQ</a></li>
+									
+							<li><a href="contact.html" class="button">Get A Quote</a></li>
+						</ul>
+					</nav>
+				</header>
+
+			<!-- Banner -->
+				<section id="banner">
+					<h2>Veritas Search</h2>
+					<p>Your All In One Digital Agency That Specialises in Web creation, Mobile App Design & Search Engine Optimization</p>
+					<ul class="actions special">
+						<li><a href="contact.html" class="button primary">Get A Quote</a></li>
+						<li><a href="services.html" class="button">Learn More</a></li>
+					</ul>
+				</section>
+
+			<!-- Main -->
+				<section id="main" class="container">
+
+					<section class="box special">
+						<header class="major">
+							<h2>Introducing the ultimate Digital Agency
+							<br />
+							</h2>
+							<p>Designing digital dominance: stunning websites, powerful apps, and SEO<br />
+							that puts you on the map. We build your growth engine.</p>
+						</header>
+						<span class="image featured"><img src="images/image-1200x393.jpg" alt="" /></span>
+					</section>
+
+					<section class="box special features">
+						<div class="features-row">
+							<section>
+								<span class="icon solid major fa-bolt accent2"></span>
+								<h3>Results Driven</h3>
+								<p>Beautiful Design, Flawless Fuction, and SEO That Fuels Growth. We Build It All. Your Partner for Digital Success, Powered By Results-Driven SEO.</p>
+							</section>
+							<section>
+								<span class="icon solid major fa-chart-area accent3"></span>
+								<h3>The Proof</h3>
+								<p>"They designed our website and strategy. Our traffic is up 150% and conversitions have soared." M.P.N. HOLDINGS (PTY) LTD.</p>
+							</section>
+						</div>
+						<div class="features-row">
+							<section>
+								<span class="icon solid major fa-cloud accent4"></span>
+								<h3>Process & Partnerships</h3>
+								<p>We listern to understand your goals and audience. We craft stunning, functional digital products. We implement SEO to ensure you are found. We track data and refine for continuous growth.</p>
+							</section>
+							<section>
+								<span class="icon solid major fa-lock accent5"></span>
+								<h3>The Next Step</h3>
+								<p>Contact Us Now to Get A Free Quote. Click the Get A Quote button and we will get back to you shortly.
+									<br> <a href="#" class="button">Get A Quote</a>
+								</p>
+								
+							</section>
+						</div>
+					</section>
+
+					<div class="row">
+						<div class="col-6 col-12-narrower">
+
+							<section class="box special">
+								<span class="image featured"><img src="images/image-576x256.jpg" alt="" /></span>
+								<h3>Testimonial section</h3>
+								<p>Integer volutpat ante et accumsan commophasellus sed aliquam feugiat lorem aliquet ut enim rutrum phasellus iaculis accumsan dolore magna aliquam veroeros.</p>
+								<ul class="actions special">
+									<li><a href="#" class="button alt">Learn More</a></li>
+								</ul>
+							</section>
+
+						</div>
+						<div class="col-6 col-12-narrower">
+
+							<section class="box special">
+								<span class="image featured"><img src="images/pic03.jpg" alt="" /></span>
+								<h3>Testimonial section</h3>
+								<p>Integer volutpat ante et accumsan commophasellus sed aliquam feugiat lorem aliquet ut enim rutrum phasellus iaculis accumsan dolore magna aliquam veroeros.</p>
+								<ul class="actions special">
+									<li><a href="#" class="button alt">Learn More</a></li>
+								</ul>
+							</section>
+
+						</div>
+					</div>
+
+				</section>
+
+			<!-- CTA -->
+				<section id="cta">
+
+					<h2>Contact Us Now!</h2>
+					<p>For All Your Queries, Questions and Anything You Would like To Know, We Are At Your Service.  </p>
+
+					<form method="post" action="#">
+							<div class="row gtr-50 gtr-uniform">
+								<div class="col-6 col-12-mobilep">
+									<input type="text" name="name" id="name" value="" placeholder="Name" />
+								</div>
+								<div class="col-6 col-12-mobilep">
+									<input type="email" name="email" id="email" value="" placeholder="Email" />
+								</div>
+								<div class="col-12">
+									<input type="text" name="subject" id="subject" value="" placeholder="Subject" />
+								</div>
+								<div class="col-12">
+									<textarea name="message" id="message" placeholder="Enter your message" rows="6"></textarea>
+								</div>
+								<div class="col-12">
+									<ul class="actions special">
+										<li><input type="submit" value="Send Message" /></li>
+									</ul>
+								</div>
+							</div>
+						</form>
+
+						
+				</section>
+
+			<!-- Footer -->
+				<footer id="footer">
+				
+						<h4><b>Email:</b> Veritassearch8@gmail.com</h4>
+						<h4><b>Phone:</b> +267 75 239 109</h4>
+						<h4><b>Location:</b> Plot 3611 Masetlheng, Tlokweng, Botswana</h4>
+						<br>
+					<!--<ul class="icons">
+						<li><a href="#" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
+						<li><a href="#" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
+						<li><a href="#" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
+						<li><a href="#" class="icon brands fa-github"><span class="label">Github</span></a></li>
+						<li><a href="#" class="icon brands fa-dribbble"><span class="label">Dribbble</span></a></li>
+						<li><a href="#" class="icon brands fa-google-plus"><span class="label">Google+</span></a></li>
+					</ul> -->
+					
+					<ul class="copyright">
+						<li>&copy; All rights reserved.</li><li>Design: <a href="#">Veritas Search</a></li>
+					</ul>
+				</footer>
+
+		</div>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/jquery.dropotron.min.js"></script>
+			<script src="assets/js/jquery.scrollex.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+
+	</body>
+</html>
